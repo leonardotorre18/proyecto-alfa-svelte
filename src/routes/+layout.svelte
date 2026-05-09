@@ -8,10 +8,10 @@
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 
 <header>
-	<nav class="flex justify-between px-16 py-4">
+	<nav class="flex justify-between px-16 py-4 items-center">
 		<div class="flex gap-8">
 			<div class="text-lg font-bold">Alfa</div>
-			<div class="flex gap-3 font-semibold text-gray-500">
+			<div class="flex gap-3 font-semibold text-gray-400">
 				<a href="/">Inicio</a>
 				<a href="/games">Juegos</a>
 				<a href="/events">Eventos</a>
@@ -20,7 +20,7 @@
 
 		<div>
 			<a href="/login">
-				<button class="bg-cyan-400 px-4 py-2 text-white font-semibold">
+				<button class="bg-cyan-400 px-4 py-2 uppercase text-gray-950 font-semibold">
 					Iniciar Sesión
 				</button>
 			</a>
@@ -34,12 +34,12 @@
 	<div class="flex">
 		<div class="flex-1">
 			<h2 class="text-lg font-bold">Alfa</h2>
-			<p class="text-gray-500">
+			<p class="text-gray-400">
 				The premier destination for competitive gaming, live broadcasts, and
 				pro-player statistics.
 			</p>
 		</div>
-		<div class="flex-1 flex gap-3 justify-end font-semibold text-gray-500">
+		<div class="flex-1 flex gap-3 justify-end font-semibold text-gray-400">
 			<a href="/">Inicio</a>
 			<a href="/games">Juegos</a>
 			<a href="/events">Eventos</a>
