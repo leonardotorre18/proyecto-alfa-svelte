@@ -1,9 +1,9 @@
 <main>
   <section class="px-16 py-20 relative overflow-hidden">
     <div class="absolute top-0 left-0 w-full h-full -z-10">
-      <img src="/hero-background.png" class="w-full h-full opacity-50" alt="">
+      <img src="/hero-background.png" class="w-full h-full opacity-50 object-cover" alt="">
     </div>
-    <div class="space-y-6">
+    <div class="space-y-6 max-w-xl">
       <span class="border-l-2 border-cyan-400 px-3 py-1 block bg-cyan-400/20 text-cyan-400 uppercase font-semibold">En Vivo: Temporada Alfa</span>
       <h1 class="text-6xl uppercase font-bold">Asciende al <span class="text-cyan-400">Reino Neón</span></h1>
       <p class="text-gray-400">Join the world's most elite competitive gaming ecosystem. Compete in high-stakes tournaments, build your legacy, and dominate the digital frontier.</p>
