@@ -6,6 +6,7 @@
         class="absolute top-0 left-0 -z-10 w-full h-full opacity-80"
         alt=""
       />
+      
     </div>
     <div class="max-w-xl mx-auto bg-gray-950/70 p-8 backdrop-blur-xs">
       <div class="text-center">

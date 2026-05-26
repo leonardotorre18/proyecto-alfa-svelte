@@ -1,6 +1,7 @@
 <script lang="ts">
 	import "./layout.css";
 	import favicon from "$lib/assets/favicon.svg";
+	  import Icon from "@iconify/svelte";
 
 	let { children } = $props();
 </script>
@@ -10,7 +11,10 @@
 <header>
 	<nav class="flex justify-between px-16 py-4 items-center">
 		<div class="flex gap-8">
-			<div class="text-lg font-bold">Alfa</div>
+			<div class="text-lg font-bold flex items-center gap-1">
+				<Icon icon="boxicons:thunder-filled" />
+				Alfa
+			</div>
 			<div class="flex gap-3 font-semibold text-gray-400">
 				<a href="/">Inicio</a>
 				<a href="/games">Juegos</a>
